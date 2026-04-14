@@ -33,15 +33,6 @@ export function createNamespaces(args: {
             },
         }, { provider: args.provider });
 
-        new k8s.networking.v1.NetworkPolicy(`${ns.name}-default-deny`, {
-            metadata: { name: "default-deny", namespace: ns.name },
-            spec: {
-                podSelector: {},
-                policyTypes: ["Ingress", "Egress"],
-            },
-        }, { provider: args.provider });
-
         return namespace;
     });
 }
-
