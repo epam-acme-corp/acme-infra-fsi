@@ -2,3 +2,5 @@ name: acme-infra-fsi
 runtime: nodejs
 description: Acme Financial Services spoke infrastructure on Azure with Pulumi TypeScript
 
+backend:
+  url: azblob://pulumi-state
