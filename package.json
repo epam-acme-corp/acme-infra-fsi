@@ -1,0 +1,21 @@
+{
+  "name": "acme-infra-fsi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Acme Financial Services spoke infrastructure with Pulumi TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "preview": "pulumi preview"
+  },
+  "dependencies": {
+    "@pulumi/azure-native": "^2.66.0",
+    "@pulumi/kubernetes": "^4.16.0",
+    "@pulumi/pulumi": "^3.124.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.12",
+    "typescript": "^5.5.4"
+  }
+}
+

@@ -1,0 +1,11 @@
+config:
+  acme-infra-fsi:environment: prod
+  acme-infra-fsi:location: eastus2
+  acme-infra-fsi:hubStackRef: acme-corp/hub/prod
+  acme-infra-fsi:paymentsDbAdminUser: acmepayments
+  acme-infra-fsi:riskDbAdminUser: acmerisk
+  acme-infra-fsi:paymentsDbAdminPassword:
+    secure: REPLACE_ME
+  acme-infra-fsi:riskDbAdminPassword:
+    secure: REPLACE_ME
+
